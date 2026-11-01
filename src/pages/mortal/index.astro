@@ -8,7 +8,7 @@ import selfinsertwebring from "../assets/lib/js/selfinsertwebring.js";
 
 const blinkies = import.meta.glob<{ default: ImageMetadata }>("../../assets/lib/gif/blinkies/*", { eager: true });
 const buttons = import.meta.glob<{ default: ImageMetadata }>("../../assets/lib/gif/buttons/*", { eager: true });
-const photos = import.meta.glob<{ default: ImageMetadata }>("../../assets/lib/gif/photos/*", { eager: true });
+const photos = import.meta.glob<{ default: ImageMetadata }>("../../assets/lib/img/photos/*", { eager: true });
 
 const bl = Object.values(blinkies).map(module => module.default);
 const bu = Object.values(buttons).map(module => module.default);
@@ -69,7 +69,7 @@ const p = Object.values(photos).map(module => module.default);
             <p> 22, they/them <br> I make furry girls & cute beats.</p>
             <p class="center"><a href="mailto:contact@mmdungeon.xyz">contact@mmd.xyz</a></p>
         </div> 
-        <div class="box" id="photos">
+        <div class="box grid grid-cols-4" id="photos">
             <div> {p.map((p) => (<Image src={p} alt="photo" loading="lazy"/>))} </div>
         </div>
         <div class="box text-center" id="collection">
