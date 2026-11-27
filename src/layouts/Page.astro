@@ -1,7 +1,7 @@
 ---
 // Files
 import '/src/global.css';
-import favicon from '/favicon.ico';
+import favicon from '/handcuffs.ico';
 import { KnownAgents } from "@knownagents/sdk"
 
 // Interface
@@ -18,7 +18,7 @@ const knownAgents = new KnownAgents("420e1fea-7931-4160-9fd6-bf87899f72fb");
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 <!doctype html>
-<html lang="en" class="crt">
+<html lang="en">
 	<head>
 		<!-- Meta -->
 		<meta charset="UTF-8" />
@@ -39,6 +39,7 @@ const knownAgents = new KnownAgents("420e1fea-7931-4160-9fd6-bf87899f72fb");
 		<!-- Title -->
 		<title>MM999 ♱ {title}</title>
 	</head>
+	<!-- Body -->
 	<body>
     	<slot/>
 	</body>

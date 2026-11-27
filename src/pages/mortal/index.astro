@@ -1,9 +1,7 @@
 ---
 import { Image } from 'astro:assets';
-import Layout from '../../layouts/Layout.astro';
+import Layout from '../../layouts/Page.astro';
 import Back from '../../layouts/components/_back.astro';
-
-
 import selfinsertwebring from "../assets/lib/js/selfinsertwebring.js";
 
 const blinkies = import.meta.glob<{ default: ImageMetadata }>("../../assets/lib/gif/blinkies/*", { eager: true });
@@ -14,29 +12,28 @@ const bl = Object.values(blinkies).map(module => module.default);
 const bu = Object.values(buttons).map(module => module.default);
 const p = Object.values(photos).map(module => module.default);
 ---
+<!-- PAGE STYLE -->
 <style>
-        body {
-            display: grid;
-            grid-template-columns: .3fr 1fr;
-            gap: 1rem;
-            max-width: 800px;
-            margin: auto;
-			background-image: url(https://i.pinimg.com/originals/32/4e/52/324e52af0fbc677f968a66fd81a36553.gif);
-        }
-        #collection img {
-            display: inline;
-        }
-        .blink-smooth {
-  animation: blinker 1.2s linear infinite;
-}
-
-@keyframes blinker {
-  50% {
-    opacity: 0;
-  }
-}
-
+	@reference "../../global.css";
+	body {
+		@apply grid gap-1 m-auto;
+		height: 100dvh;
+        max-width: 800px;
+        grid-template-columns: .3fr 1fr;
+		background-image: url(https://i.pinimg.com/originals/32/4e/52/324e52af0fbc677f968a66fd81a36553.gif);
+	}
+    #collection img {
+        display: inline;
+    }
+    .blink-smooth {
+        animation: blinker 1.2s linear infinite;
+    }
+    @keyframes blinker {
+        50% { opacity: 0; }
+    }
 </style>
+
+<!-- PAGE -->
 <Layout title='Mortal'>
     <aside>
         <div class="box">
@@ -81,7 +78,7 @@ const p = Object.values(photos).map(module => module.default);
             <p class="center"><a href="mailto:contact@mmdungeon.xyz">contact@mmd.xyz</a></p>
         </div>
         <div class="box text-center">
-            <a class="blink-smooth" href="https://docs.google.com/document/d/1cn3WAd7HxbYC5UuqwMyqz-o9SjTe092D7lIPH8gaWTw/edit?usp=sharing"><h1>COMMISSION ME</h1></a>
+            <a class="blink-smooth" href="https://docs.google.com/document/d/1cn3WAd7HxbYC5UuqwMyqz-o9SjTe092D7lIPH8gaWTw/edit?usp=sharing"><h1>COMMISSION ME !!</h1></a>
         </div> 
         <div class="box grid grid-cols-4" id="photos">
             <div> {p.map((p) => (<Image src={p} alt="photo" loading="lazy"/>))} </div>
@@ -92,7 +89,10 @@ const p = Object.values(photos).map(module => module.default);
         </div>
         <div class="box text-center">
             <ul class="gap-4 py-2 flex justify-center text-2xl">
+                <a href="https://mortalmutt999.tumblr.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tumblr"></i></a>
                 <a href="https://www.instagram.com/mortalmutt999/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+                <!-- <a href="https://www.youtube.com/@mortalmutt999" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube"></i></a> -->
+                <!-- <a href="https://www.mortalmutt999.itch.io/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-itch-io"></i></a> -->
             </ul>
         </div>
     </main>

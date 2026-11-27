@@ -1,13 +1,17 @@
 ---
-import Layout from '../layouts/Layout.astro';
+import Layout from '../layouts/Page.astro';
 ---
+<!-- PAGE STYLE -->
+<style>
+	@reference "../global.css";
+	body {
+		@apply flex;
+		height: 100dvh;
+	}
+</style>
+
+<!-- PAGE -->
 <Layout title="404">
-	<style>
-		body {
-			height: 100dvh;
-			display: flex;
-		}
-	</style>
 	<main class="text-center center">
 		<p>The page you requested is missing.</p>
 		<p> <a href="/">return</a> </p>

@@ -1,21 +1,23 @@
 ---
-// Import
 import { Image } from 'astro:assets';
-import Layout from '../../../layouts/Layout.astro';
+import Layout from '../../../layouts/Page.astro';
 import Back from '../../../layouts/components/_back.astro';
 
-// Images
 import gfPainting from '../../../assets/lib/img/gf.webp';
 import skull from '../../../assets/lib/img/dividers/skull.png';
 import blackpurpleheart from '../../../assets/lib/img/dividers/blackpurpleheart.png';
 ---
+<!-- PAGE STYLE -->
 <style>
-body {
-    max-width: 800px;
-    margin: auto;
-	background-image: url(https://i.pinimg.com/originals/b0/ac/c7/b0acc7034fa8a50aee3bba074e06854a.gif);
-}	
+	@reference "../../../global.css";
+	body {
+		@apply m-auto;
+    	max-width: 800px;
+		background-image: url(https://i.pinimg.com/originals/b0/ac/c7/b0acc7034fa8a50aee3bba074e06854a.gif);
+	}
 </style>
+
+<!-- PAGE -->
 <Layout title="<3">
 	<section>
 		<div>

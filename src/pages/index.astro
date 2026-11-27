@@ -1,28 +1,26 @@
 ---
-import { Image } from 'astro:assets';
-import Layout from '../layouts/Layout.astro';
+import Layout from '../layouts/Page.astro';
 import Link from '../layouts/components/_link.astro';
-import Back from '../../layouts/components/_back.astro';
 ---
+<!-- PAGE STYLE -->
+<style>
+	@reference "../global.css";
+	body {
+		@apply flex flex-col justify-between bg-fixed overflow-hidden;
+		background-image: url(/src/assets/lib/img/bg.webp);
+	}
+</style>
+
+<!-- PAGE -->
 <Layout title='Index'>
-	<style>
-		body {
-			display: flex;
-			flex-direction: column;
-			height: 100dvh;
-			justify-content: space-between;
-			background-image: url(/src/assets/lib/img/bg.webp);
-			background-attachment: fixed;
-  			overflow: hidden;
-		}
-	</style>
 	<header class="px-2 title">
 		<h1>mmdungeon.xyz</h1>
 	</header>
 	<main>
 		<Link navlink='Mortal' link="/mortal/" img="https://i.pinimg.com/originals/21/b1/8e/21b18e36c3b8cd598ddde91d8e619634.gif" position='left: 20vw; top: 18vw; width: 15vw;'/>	
-		<!-- Outgoing -->
-		<Link navlink='Grimoire' link="https://mortalmutt999.tumblr.com/" img="https://i.pinimg.com/originals/9d/1c/2f/9d1c2fbc8682b4302c8c3c1fb50645a4.gif" position='left: 30vw; top: 28vw; width: 15vw;'/>	
+		<!-- <Link navlink='Grimoire' link="/grimoire/" img="https://i.pinimg.com/originals/9d/1c/2f/9d1c2fbc8682b4302c8c3c1fb50645a4.gif" position='left: 50vw; top: 15vw; width: 15vw;'/>	 -->
+		<!-- <Link navlink='Relics' link="/relics/" img="https://i.pinimg.com/originals/82/6e/78/826e78c681870f15a32d61557d8cf4fd.gif" position='left: 30vw; top: 28vw; width: 15vw;'/>	 -->
+		<!-- outgoing -->
 	</main>
 	<footer class="flex flex-col gap absolute bottom-2 right-4 justify-end">
 		<a href="https://mmdungeon.atabook.org/" target="_blank" rel="noopener noreferrer"> <script language="javascript" type="text/javascript" src="//counter1.fc2.com/counter.php?id=40502263&main=1"></script><noscript><img src="//counter1.fc2.com/counter_img.php?id=40502263&main=1" /></noscript> </a>

@@ -1,16 +1,19 @@
 ---
-import { Image } from 'astro:assets';
-import Layout from '../../layouts/Layout.astro';
+import Layout from '../../layouts/Page.astro';
 import Back from '../../layouts/components/_back.astro';
 ---
+<!-- PAGE STYLE -->
 <style>
-    body {
-        gap: 1rem;
-        max-width: 800px;
-        margin: auto;
-        text-align: center;
-		background-image: url(https://i.pinimg.com/originals/32/4e/52/324e52af0fbc677f968a66fd81a36553.gif);
-    }
+	  @reference "../../global.css";
+	  body {
+		  @apply gap-1 m-auto text-center;
+		  background-image: url(https://i.pinimg.com/originals/32/4e/52/324e52af0fbc677f968a66fd81a36553.gif);
+		  height: 100dvh;
+	  }
+</style>
+
+<!-- PAGE -->
+<style>
     body.lightbox-open .container {
       filter: blur(2px);
       transition: filter 0.2s ease-out;

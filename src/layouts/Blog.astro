@@ -1,0 +1,46 @@
+---
+// Constants
+import '/src/global.css';
+import favicon from '/handcuffs.ico';
+const { frontmatter } = Astro.props;
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+<!doctype html>
+<html lang="en">
+	<head>
+		<!-- Meta -->
+		<meta charset="UTF-8" />
+		
+		<!-- Scripts -->
+		<script src="../assets/lib/js/no_click.js"></script>
+		
+		<!-- Links -->
+		<link rel="icon" type="image/svg+xml" href={favicon}/>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+		<link rel="alternate" href="/src/feed.xml" type="application/rss+xml" title="RSS">
+		
+		<!-- Title -->
+		<title>𖤐 999 Grimoire 𖤐</title>
+	</head>
+	<!-- Style -->
+	<style>
+		@reference "../global.css";
+		body {
+			@apply gap-1 m-auto p-1 flex;
+		}
+		table {
+			@apply m-4 mt-8 m-auto;
+			width: 700px;
+		}
+	</style>
+	<!-- Body -->
+	<body>
+		<table id="blogCont">
+			<tr> <td> <p>MM999's Grimoire</p> </td> </tr>
+			<tr> <td> <a href="/grimoire/">home</a> | <a href="">blog</a> | <a href="">style</a> | <a href="">emotes</a> | <a href="/">back</a></td> </tr>
+			<tr> <td> <p> <slot/> </p> </td> </tr>
+		</table>
+	</body>
+</html>
