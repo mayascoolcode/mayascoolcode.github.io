@@ -2,8 +2,13 @@
 // Constants
 import '/src/global.css';
 import favicon from '/handcuffs.ico';
-const { frontmatter } = Astro.props;
 
+interface Props {
+  	post: string;
+    date: string;
+    tags: string;
+}
+const { url, post, date, tags } = Astro.props;
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
 // Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
@@ -28,18 +33,17 @@ const { frontmatter } = Astro.props;
 	<style>
 		@reference "../global.css";
 		body {
-			@apply gap-1 m-auto p-1 flex;
+			background-image: url(https://i.pinimg.com/originals/99/6c/05/996c056a0e9ebdcd1ceb8efc65c724b0.gif);
 		}
 		table {
-			@apply m-4 mt-8 m-auto;
 			width: 700px;
 		}
 	</style>
 	<!-- Body -->
-	<body>
-		<table id="blogCont">
+	<body class="gap-1 m-auto p-1 flex">
+		<table class="m-4 my-8 m-auto bg-bg">
 			<tr> <td> <p>MM999's Grimoire</p> </td> </tr>
-			<tr> <td> <a href="/grimoire/">home</a> | <a href="">blog</a> | <a href="">style</a> | <a href="">emotes</a> | <a href="/">back</a></td> </tr>
+			<tr> <td> <a href="/grimoire/">home</a> | <a href="/grimoire/posts/">posts</a> | <a href="https://mortalmutt999.tumblr.com/" target="_blank" rel="noopener noreferrer">archive</a> | <a href="/grimoire/emotes/">emotes</a> | <a href="/">back</a></td> </tr>
 			<tr> <td> <p> <slot/> </p> </td> </tr>
 		</table>
 	</body>

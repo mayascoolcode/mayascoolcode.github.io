@@ -1,0 +1,24 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../layouts/Page.astro';
+import Back from '../layouts/components/_back.astro';
+
+import underCon from '../assets/lib/gif/undercon.gif';
+---
+<!-- PAGE STYLE -->
+<style>
+	@reference "../global.css";
+	body {
+		@apply flex;
+		height: 100dvh;
+		background-image: url(https://i.pinimg.com/originals/c2/da/c2/c2dac255525256c6f126980f8d5bb120.gif);
+	}
+</style>
+
+<!-- PAGE -->
+<Layout title="Laments">
+    <main class="m-auto">
+		<Image src={underCon} alt="under construction!!!" width="500"/>
+    </main>
+    <Back/>
+</Layout>

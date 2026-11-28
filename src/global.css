@@ -4,9 +4,14 @@
     font-family: display;
     src: url('/src/assets/lib/fonts/Jeffrson.ttf');
 }
+@font-face {
+    font-family: text;
+    src: url('/src/assets/lib/fonts/basiic.ttf');
+}
 
 @theme {
     --font-display: display;
+    --font-text: text;
     --color-bg: #000;
     --color-fg: #fff;
     --color-accent: #b794c3;
@@ -25,7 +30,7 @@ html {
     @apply scroll-smooth;
 }
 body {
-    @apply bg-bg text-fg text-base/4 font-serif p-2 bg-cover;
+    @apply bg-bg text-fg text-base/4 font-text p-2 bg-cover;
 }
 h1 {
     @apply text-4xl;
@@ -49,7 +54,7 @@ mark {
     @apply bg-accent text-bg;
 }
 table, tr, td {
-    @apply border-1 border-accent border-collapse p-2 table-fixed;
+    @apply border-1 border-accent border-collapse p-2 table-fixed text-left;
 }
 
 .center {

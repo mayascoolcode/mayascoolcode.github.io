@@ -1,0 +1,10 @@
+---
+const { url, date, post } = Astro.props;
+
+const formattedDate = new Date(date).toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'numeric',
+  day: 'numeric',
+});
+---
+<li class="flex gap-4"> <p id="date">{formattedDate}</p> <p><a href={url}>{post}</a></p></li>

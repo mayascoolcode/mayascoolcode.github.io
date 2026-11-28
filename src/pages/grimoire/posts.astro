@@ -1,0 +1,21 @@
+---
+import Layout from '../../layouts/Blog.astro';
+import Post from '../../layouts/components/_post.astro';
+
+import { getCollection } from "astro:content";
+const { frontmatter } = Astro.props;
+
+const allPosts = await getCollection("blog");
+---
+
+<Layout>
+    <section>
+            <ul class="pl-4">
+                {
+                    allPosts.map((post) => (
+                        <Post url={`/posts/${post.id}/`} date={post.data.date} post={post.data.post}/>
+                ))
+            }
+        </ul>
+    </section>
+</Layout>
