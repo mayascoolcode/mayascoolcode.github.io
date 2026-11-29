@@ -1,16 +1,14 @@
 ---
-post: 'Welome to MMDungeon.xyz <3'
+post: 'Welcome to MMDungeon.xyz <3'
 date: 2026-11-28
 tags: ["about"]
 ---
 
-Hi, I'm Mortalmutt999.
+Hi, I'm Mortalmutt999, the webmistress.
 
-I am a comp sci major and artist. 
+I started this website to share my projects and express myself, away from corporate social media. It's design is inspired by girly media, the old internet, and my maladaptive daydreams. This is my blog for my thoughts and feels.
 
-I started MMDungeon as a hub for all my projects and an alternative to social media. It's design is inspired by girly media, the old internet, and my maladaptive daydreams.
-
-I update this site every month. Feel free to bookmark it, or use the RSS Feed, and check up with me every once in a while if you feel so inclinced.
+I update this site about every month. Feel free to bookmark it, or use the RSS feed, and check up with me every once in a while if you feel so inclinced.
 
 
 
